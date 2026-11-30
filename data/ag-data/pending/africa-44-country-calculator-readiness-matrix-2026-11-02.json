@@ -735,7 +735,8 @@
           "Wholesale/retail observations were not relabelled as farmgate.",
           "Original units were retained.",
           "No calculator code, formula, active profile or deployment was changed."
-        ]
+        ],
+        "arithmetic_note": "The published net-return column does not exactly reconcile to total revenue less total cost including rent for three rows: Menoufia +EGP 1/feddan, Qalyubia +EGP 1/feddan and Sohag +EGP 66/feddan (reported net return minus recomputed net return). Values are retained as printed; Sohag requires source verification."
       }
     },
     {
