@@ -1,0 +1,180 @@
+{
+  "title": "GoOrganicAfrica 44-country calculator readiness — Egypt follow-up 62",
+  "country": {
+    "name": "Egypt",
+    "iso_alpha2": "EG",
+    "iso_alpha3": "EGY"
+  },
+  "review_date": "2026-11-30",
+  "branch": "data/44-country-calculator-readiness",
+  "status": "research_only_not_calculator_ready",
+  "administrative_geography": {
+    "first_level_units": [
+      "Alexandria",
+      "Aswan",
+      "Asyut",
+      "Beheira",
+      "Beni Suef",
+      "Cairo",
+      "Dakahlia",
+      "Damietta",
+      "Faiyum",
+      "Gharbia",
+      "Giza",
+      "Ismailia",
+      "Kafr El Sheikh",
+      "Luxor",
+      "Matrouh",
+      "Minya",
+      "Monufia",
+      "New Valley",
+      "North Sinai",
+      "Port Said",
+      "Qalyubia",
+      "Qena",
+      "Red Sea",
+      "Sharqia",
+      "Sohag",
+      "South Sinai",
+      "Suez"
+    ],
+    "verified_count": 27,
+    "source": "State Information Service, Government of Egypt",
+    "source_url": "https://sis.gov.eg/en/egypt/basic-information/",
+    "lower_levels": {
+      "government_summary": "225 cities, 91 districts, 837 sheyakhat and 4,727 villages as reported by SIS from an official CAPMAS report",
+      "alternative_boundary_catalogue": "OCHA/CAPMAS-derived COD-AB metadata reports 365 Admin-2 regions and 5,716 Admin-3 units with partial coverage",
+      "status": "Lower-level codes and boundaries not imported; the hierarchies need crosswalk validation."
+    },
+    "selector_added": true
+  },
+  "crop_statistics": {
+    "recent_release_date": "2026-11-24",
+    "publisher": "CAPMAS release summary reproduced by Al-Ahram Gate",
+    "source_url": "https://gate.ahram.org.eg/News/5990967.aspx",
+    "reference_period": "2024/2025",
+    "national_observations": [
+      {
+        "crop": "wheat",
+        "area_feddan": 3400000,
+        "production_tonnes": 9900000
+      },
+      {
+        "crop": "rice",
+        "area_feddan": 1260000,
+        "production_tonnes": 5100000
+      },
+      {
+        "crop": "tomato",
+        "area_feddan": 375200,
+        "production_tonnes": 6400000
+      },
+      {
+        "crop": "potato",
+        "area_feddan": 704000,
+        "production_tonnes": 10100000
+      },
+      {
+        "crop": "orange",
+        "area_feddan": 372100,
+        "production_tonnes": 3700000
+      },
+      {
+        "crop": "banana",
+        "area_feddan": 78900,
+        "production_tonnes": 1200000
+      }
+    ],
+    "caveat": "National area/output only. Primary 2024/25 governorate-season workbook not retrieved; no regional allocation or yield derived."
+  },
+  "historical_regional_enterprise_extract": {
+    "reference_period": "2021/2022",
+    "crop": "wheat",
+    "governorate_rows": 19,
+    "data_file": "data/ag-data/pending/egypt-wheat-enterprise-benchmark-2021-2022.json",
+    "source_url": "https://www.agri.gov.eg/uploads/topics/17163517037851.pdf",
+    "finding": "Yield, farmgate price, input/operation costs, revenue, rent and net return are reported by governorate for one historical crop.",
+    "arithmetic_review": {
+      "operation_cost_rows": 19,
+      "operation_cost_rows_reconciled": 19,
+      "input_cost_rows": 19,
+      "input_cost_rows_reconciled": 19,
+      "revenue_component_and_cost_rows": 19,
+      "revenue_component_and_cost_rows_reconciled": 19,
+      "net_return_exact_rows": 16,
+      "net_return_differences": [
+        {
+          "governorate": "Menoufia",
+          "reported_minus_recomputed_egp_per_feddan": 1
+        },
+        {
+          "governorate": "Qalyubia",
+          "reported_minus_recomputed_egp_per_feddan": 1
+        },
+        {
+          "governorate": "Sohag",
+          "reported_minus_recomputed_egp_per_feddan": 66
+        }
+      ]
+    },
+    "caveat": "Historical evidence only; not current calculator input."
+  },
+  "official_database_routes": [
+    {
+      "topic": "Crop composition",
+      "url": "https://www.agri.gov.eg/databases/80",
+      "status": "filters for land type/year/governorate/crop season visible; no numeric rows rendered"
+    },
+    {
+      "topic": "Historical farmgate prices",
+      "url": "https://agri.gov.eg/databases/81",
+      "status": "farm price EGP/tonne and traded price EGP/kg schema visible; no dated observations rendered"
+    },
+    {
+      "topic": "Daily crop prices",
+      "url": "https://www.agri.gov.eg/databases_search/83",
+      "status": "wholesale Obour and retail national sample only; not farmgate"
+    },
+    {
+      "topic": "MALR statistics responsibilities",
+      "url": "https://www.agri.gov.eg/organize",
+      "status": "ministry confirms crop area/productivity by governorate centre/variety and per-feddan cost estimation; seasonal bulletins"
+    }
+  ],
+  "criterion_status": {
+    "crop_area_production_yield_by_commodity_and_season": "partial_MALR_2021_22_wheat_yield_and_reported_area_table_extracted_for_19_governorates; CAPMAS_2024_25_release_has_recent_national_crop_area_and_output_only; 17_enterprise_crop_season_governorate_tables_and_current_primary_CAPMAS_workbook_extract_pending",
+    "dated_local_farmgate_prices_and_units": "partial_MALR_2021_22_wheat_farmgate_price_885_EGP_per_ardab_extracted_by_19_governorates; MALR_historical_price_database_schema_EGP_per_tonne_confirmed_but_current_dated_rows_not_rendered; 2026_governorate_farmgate_quotes_pending",
+    "seed_and_planting_material_costs": "partial_MALR_2021_22_wheat_seed_cost_EGP_per_feddan_extracted_for_19_governorates; historical_only_current_farmer_paid_seed_prices_and_subsidy_copayments_missing",
+    "fertilizer_and_soil_amendment_costs": "partial_MALR_2021_22_wheat_fertilizer_and_manure_cost_components_extracted_for_19_governorates; current_product_prices_rates_and_farmer_paid_copayments_missing",
+    "crop_protection_costs": "partial_MALR_2021_22_wheat_insecticide_and_pest_control_cost_components_extracted_for_19_governorates; current_product_level_prices_rates_and_crop_budgets_missing",
+    "irrigation_water_and_energy_costs": "partial_MALR_2021_22_wheat_irrigation_operation_cost_extracted_for_19_governorates_but_water_and_energy_not_separated; current_pumping_tariffs_fuel_and_water_charges_missing",
+    "labour_rates_and_operations": "partial_MALR_2021_22_wheat_labour_cost_per_feddan_extracted_for_19_governorates; current_daily_piece_rate_and_operation_day_schedules_missing",
+    "machinery_and_land_preparation_costs": "partial_MALR_2021_22_wheat_machinery_and_land_preparation_cost_components_extracted_for_19_governorates; current_machine_hire_rates_and_capacity_missing",
+    "regional_enterprise_budget_and_gross_margin": "partial_historical_2021_22_wheat_yield_farmgate_price_revenue_cost_rent_and_net_return_table_extracted_for_19_governorates; other_16_enterprises_and_current_region_budgets_missing",
+    "currency_and_exchange_rate_method": "partial_EGP_confirmed_as_domestic_currency; domestic_EGP_budget_unit_policy_known_but_calculator_currency_format_rounding_and_imported_input_FX_date_method_tests_pending",
+    "source_provenance_and_observation_date": "partial_MALR_official_2021_22_cost_and_net_return_bulletin_published_2024_05_22_and_CAPMAS_2024_25_bulletin_release_2026_11_24_recorded; primary_CAPMAS_2024_25_workbook_and_current_database_observation_rows_not_retrieved",
+    "calculator_mapping_and_test_cases": "blocked_historical_ardab_per_feddan_data_not_yet_converted_or_mapped_to_calculator_schema; no_Egypt_country_region_regression_cases_or_localized_label_tests"
+  },
+  "sources": [
+    "https://sis.gov.eg/en/egypt/basic-information/",
+    "https://www.agri.gov.eg/organize",
+    "https://www.agri.gov.eg/databases/80",
+    "https://agri.gov.eg/databases/81",
+    "https://www.agri.gov.eg/databases_search/83",
+    "https://www.agri.gov.eg/uploads/topics/17163517037851.pdf",
+    "https://www.agri.gov.eg/library/topic/19222",
+    "https://www.agri.gov.eg/library/topic/19384",
+    "https://gate.ahram.org.eg/News/5990967.aspx",
+    "https://www.censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/665/download/1966",
+    "https://findgis.com/datasets/ocha/egypt-subnational-administrative-boundaries-cod-ab"
+  ],
+  "safeguards": [
+    "Egypt remains not_active.",
+    "National crop totals were not allocated to governorates.",
+    "2021/22 wheat data were not treated as current price/cost schedules.",
+    "Wholesale/retail prices were not relabelled as farmgate.",
+    "Original ardab/feddan and EGP/ardab units were retained.",
+    "No existing active country profile, formula, calculator schema or deployment was changed."
+  ],
+  "next_step": "Retrieve primary CAPMAS 2024/25 governorate-season tables and current MALR crop, farmgate-price and cost observations; validate lower-level codes; then build current 17-enterprise regional budgets and functional tests."
+}
