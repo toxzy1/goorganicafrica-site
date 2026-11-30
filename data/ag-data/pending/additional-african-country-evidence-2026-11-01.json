@@ -6198,7 +6198,8 @@
           "Current farmer-paid costs and 17 enterprise budgets.",
           "Validated markaz/city/village boundary codes.",
           "EGP locale, FX policy, localized labels, schema mapping and calculation tests."
-        ]
+        ],
+        "arithmetic_note": "The published net-return column does not exactly reconcile to total revenue less total cost including rent for three rows: Menoufia +EGP 1/feddan, Qalyubia +EGP 1/feddan and Sohag +EGP 66/feddan (reported net return minus recomputed net return). Values are retained as printed; Sohag requires source verification."
       }
     },
     {
