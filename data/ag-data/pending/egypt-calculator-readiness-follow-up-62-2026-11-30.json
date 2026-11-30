@@ -176,5 +176,6 @@
     "Original ardab/feddan and EGP/ardab units were retained.",
     "No existing active country profile, formula, calculator schema or deployment was changed."
   ],
-  "next_step": "Retrieve primary CAPMAS 2024/25 governorate-season tables and current MALR crop, farmgate-price and cost observations; validate lower-level codes; then build current 17-enterprise regional budgets and functional tests."
+  "next_step": "Retrieve primary CAPMAS 2024/25 governorate-season tables and current MALR crop, farmgate-price and cost observations; validate lower-level codes; then build current 17-enterprise regional budgets and functional tests.",
+  "arithmetic_note": "The published net-return column does not exactly reconcile to total revenue less total cost including rent for three rows: Menoufia +EGP 1/feddan, Qalyubia +EGP 1/feddan and Sohag +EGP 66/feddan (reported net return minus recomputed net return). Values are retained as printed; Sohag requires source verification."
 }
