@@ -5886,7 +5886,7 @@
     {
       "country_code": "EG",
       "country_name": "Egypt",
-      "evidence_status": "official_CAPMAS_2023_24_governorate_crop_bulletin_and_MALR_farmgate_price_database_identified_extraction_and_enterprise_costs_pending",
+      "evidence_status": "official_27_governorate_selector_added_MALR_2021_22_wheat_regional_enterprise_tables_extracted_CAPMAS_2024_25_national_release_summary_found_current_governorate_crop_price_cost_exports_pending",
       "sources": [
         {
           "title": "Crop Areas and Plant Production 2023/24 — CAPMAS Excel dataset",
@@ -6062,6 +6062,52 @@
             }
           ],
           "note": "Use the 27 governorates as the administrative selection layer. The seven broad regions are a separate grouping and should not replace governorate-level records."
+        },
+        {
+          "title": "Statistical Cost Production and Net Return Bulletin, Part 1 (Winter Field Crops & Vegetables), 2021/2022",
+          "publisher": "MALR Economic Affairs Sector",
+          "url": "https://www.agri.gov.eg/uploads/topics/17163517037851.pdf",
+          "publication_date": "2024-05-22",
+          "reference_period": "2021/2022",
+          "status": "official_wheat_tables_2_and_35_extracted_for_19_governorates",
+          "note": "Original units retained: ardab/feddan, EGP/ardab and EGP/feddan. See structured extract file."
+        },
+        {
+          "title": "CAPMAS annual bulletin on crop areas and plant production 2024/2025 — release summary",
+          "publisher": "CAPMAS as reported by Al-Ahram Gate",
+          "url": "https://gate.ahram.org.eg/News/5990967.aspx",
+          "publication_date": "2026-11-24",
+          "reference_period": "2024/2025",
+          "status": "secondary_press_summary_of_new_CAPMAS_release_national_totals_only_primary_workbook_pending",
+          "note": "National crop area/output only; no governorate allocations or yields inferred."
+        },
+        {
+          "title": "MALR Economic Affairs Sector statistical responsibilities",
+          "publisher": "Ministry of Agriculture and Land Reclamation, Egypt",
+          "url": "https://www.agri.gov.eg/organize",
+          "status": "official_data_production_methodology",
+          "note": "Ministry describes crop area/productivity by governorate centre and variety, cost-per-feddan estimation, and seasonal statistical bulletins."
+        },
+        {
+          "title": "MALR crop composition database interface",
+          "publisher": "Ministry of Agriculture and Land Reclamation, Egypt",
+          "url": "https://www.agri.gov.eg/databases/80",
+          "status": "filter_schema_confirmed_observation_rows_not_rendered",
+          "note": "Interface exposes land type, year, planted area, cropped area and governorate fields."
+        },
+        {
+          "title": "MALR historical farmgate price database interface",
+          "publisher": "Ministry of Agriculture and Land Reclamation, Egypt",
+          "url": "https://agri.gov.eg/databases/81",
+          "status": "filter_schema_confirmed_observation_rows_not_rendered",
+          "note": "Interface distinguishes farm prices in EGP/tonne from traded prices in EGP/kg."
+        },
+        {
+          "title": "Egypt administrative divisions",
+          "publisher": "State Information Service, Government of Egypt",
+          "url": "https://sis.gov.eg/en/egypt/basic-information/",
+          "status": "official_27_governorate_first_level_count_and_lower_level_summary",
+          "note": "Reports 27 governorates, 225 cities, 91 districts, 837 sheyakhat and 4,727 villages; lower-level codes not crosswalked."
         }
       ],
       "priority_commodities": [
@@ -6080,15 +6126,80 @@
         "pig"
       ],
       "remaining_gaps": [
-        "download and extract the CAPMAS 2023/24 workbook and/or MALR crop-composition database by crop, governorate and winter/summer/Nili season; reconcile planted, cropped and harvested area definitions",
-        "verify crop-specific multi-season yields for the calculator's 17 commodities; do not use national production-only totals or secondary transcriptions as yields",
-        "extract dated MALR farm-gate price records by crop, season and year, retaining EGP/tonne and distinguishing traded EGP/kg observations",
-        "obtain current farmer-paid seed, fertilizer, crop-protection, labour, machinery, irrigation-water, energy, land-rent and transport costs by governorate and production system",
-        "download and extract 2024 livestock and poultry reports and obtain region-specific enterprise costs and output prices",
-        "document governorate-to-seven-region mapping only as a grouping layer; preserve governorate and old-land/new-land/reclaimed production distinctions where supported",
-        "build crop-specific regional enterprise budgets, currency handling and calculator test cases before activation"
+        "extract primary CAPMAS 2024/25 governorate-by-crop seasonal tables and reconcile planted/cropped/harvested area",
+        "export current MALR crop-composition and farmgate-price observations by governorate, crop, season and date",
+        "obtain current farmer-paid seed, fertilizer, crop-protection, irrigation, energy, labour, machinery, rent and transport costs",
+        "validate lower-level governorate-to-markaz/city/village codes and boundaries",
+        "build current regional budgets for all 17 supported enterprises",
+        "document EGP formatting, rounding, imported-input FX dates, localized labels, schema mapping and country/region tests"
       ],
-      "extraction_status": "Batch 47 confirms primary statistical and price-data interfaces: CAPMAS 2023/24 bulletin metadata reports 17.0 million feddans cropped area and 10.1 million feddans planted area and identifies governorate-level winter, summer and Nili indicators; MALR exposes a crop-composition database and a historical farm-gate price database (EGP/tonne) as well as separate daily wholesale/retail data. Accessible pages exposed schema but not downloadable observation rows in this review. No regional crop yield, farm-gate quote or farm budget is admitted; Egypt remains directory-only."
+      "extraction_status": "Batch 62 adds the 27-governorate first-level selector and extracts the official MALR 2021/22 wheat cost/net-return tables for 19 governorates into a structured file. CAPMAS 2024/25 release summary provides recent national area/output for six crops, but primary governorate-season workbook remains outstanding. MALR current database interfaces expose schema but no current observation rows rendered. No current calculator values admitted.",
+      "follow_up_2026_11_30": {
+        "review_date": "2026-11-30",
+        "status": "research_only_not_published_to_calculator",
+        "data_extract_file": "data/ag-data/pending/egypt-wheat-enterprise-benchmark-2021-2022.json",
+        "first_level_regions": [
+          "Alexandria",
+          "Aswan",
+          "Asyut",
+          "Beheira",
+          "Beni Suef",
+          "Cairo",
+          "Dakahlia",
+          "Damietta",
+          "Faiyum",
+          "Gharbia",
+          "Giza",
+          "Ismailia",
+          "Kafr El Sheikh",
+          "Luxor",
+          "Matrouh",
+          "Minya",
+          "Monufia",
+          "New Valley",
+          "North Sinai",
+          "Port Said",
+          "Qalyubia",
+          "Qena",
+          "Red Sea",
+          "Sharqia",
+          "Sohag",
+          "South Sinai",
+          "Suez"
+        ],
+        "historical_wheat_extract": "Official MALR 2021/22 tables for 19 governorates with yield, farmgate price, operation/input costs, revenue, rent and net return in original units.",
+        "arithmetic_review": {
+          "operation_cost_rows": 19,
+          "operation_cost_rows_reconciled": 19,
+          "input_cost_rows": 19,
+          "input_cost_rows_reconciled": 19,
+          "revenue_component_and_cost_rows": 19,
+          "revenue_component_and_cost_rows_reconciled": 19,
+          "net_return_exact_rows": 16,
+          "net_return_differences": [
+            {
+              "governorate": "Menoufia",
+              "reported_minus_recomputed_egp_per_feddan": 1
+            },
+            {
+              "governorate": "Qalyubia",
+              "reported_minus_recomputed_egp_per_feddan": 1
+            },
+            {
+              "governorate": "Sohag",
+              "reported_minus_recomputed_egp_per_feddan": 66
+            }
+          ]
+        },
+        "recent_national_crop_release": "CAPMAS 2024/25 release summary dated 2026-11-24; primary governorate workbook pending.",
+        "unresolved": [
+          "Primary CAPMAS 2024/25 governorate-by-crop tables and area definitions.",
+          "Current MALR crop-composition and farmgate price observations by governorate/season/date.",
+          "Current farmer-paid costs and 17 enterprise budgets.",
+          "Validated markaz/city/village boundary codes.",
+          "EGP locale, FX policy, localized labels, schema mapping and calculation tests."
+        ]
+      }
     },
     {
       "country_code": "DZ",
