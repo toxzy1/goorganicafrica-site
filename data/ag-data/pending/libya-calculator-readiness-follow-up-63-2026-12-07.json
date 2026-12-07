@@ -1,0 +1,115 @@
+{
+  "country": "Libya",
+  "iso2": "LY",
+  "iso3": "LBY",
+  "batch": 63,
+  "review_date": "2026-12-07",
+  "status": "research_follow_up_not_calculator_ready_not_active",
+  "purpose": "Scheduled readiness follow-up. Preserve all 10 existing active country profiles and calculator formulas. No activation, merge, pull request or deployment.",
+  "administrative_geography": {
+    "legal_framework": "Law No. 59 of 2012 defines governorates, municipalities and localities as local-government levels.",
+    "current_ministry_directory": "The Ministry of Local Government's municipalities page lists municipal units numbered through 143.",
+    "first_level_status": "not_verified",
+    "decision_2022_184": {
+      "issued": "2022-02-28",
+      "listed_units": 19,
+      "legal_status": "marked fully repealed in the legal archive",
+      "use_in_selector": false
+    },
+    "selector_decision": "Do not add a first-level region entry yet. Municipalities may be considered for a future operational local selector only after official codes, transliterations and GIS boundaries are validated.",
+    "sources": [
+      "https://www.lgm.gov.ly/municipalities",
+      "https://ssf.gov.ly/wp-content/uploads/2012/09/قانون-رقم-59-لسنة-2012-بشان-نظام-الادارة-المحلية.pdf",
+      "https://lawsociety.ly/legislation/قرار-184-تصويب-حكم-بقرار-رقم-182-إنشاء-وتنظيم-المقاطعات/"
+    ]
+  },
+  "crop_statistics": {
+    "period": "2024 national statistics",
+    "cereal_area_ha": 249794,
+    "cereal_production_t": 164800.15,
+    "cereal_yield_hg_ha": 659.7,
+    "barley_area_ha": 126698,
+    "barley_production_t": 65000,
+    "barley_reported_yield_hg_ha": 513,
+    "barley_yield_status": "flagged_inconsistent_do_not_use",
+    "note": "All are national values. The barley yield does not reconcile with production divided by area; no inferred correction and no regional allocation.",
+    "sources": [
+      "https://www.sesric.org/cif.php?c_code=26",
+      "https://cb.apps.fao.org/country/LBY/pdf_archive/LBY_Archive.pdf"
+    ]
+  },
+  "market_prices": {
+    "source": "Libya Trade Network Local Price Index",
+    "date": "2026-12-06",
+    "level": "retail",
+    "observations": [
+      {
+        "item": "first-grade local onion",
+        "price": 7,
+        "unit": "LYD/kg"
+      },
+      {
+        "item": "first-grade local tomato",
+        "price": 10,
+        "unit": "LYD/kg"
+      },
+      {
+        "item": "first-grade local potato",
+        "price": 8,
+        "unit": "LYD/kg"
+      },
+      {
+        "item": "local hot green pepper",
+        "price": 8,
+        "unit": "LYD/kg"
+      },
+      {
+        "item": "local cucumber",
+        "price": 8,
+        "unit": "LYD/kg"
+      }
+    ],
+    "note": "Retail prices only; not farmgate revenue inputs. Displayed snapshot lacks a validated market-to-municipality crosswalk.",
+    "source_url": "https://lpi.ltnet.gov.ly/"
+  },
+  "readiness": {
+    "crop_area_production_yield": "partial_national_2024_series_only_regional_tables_missing_barley_yield_inconsistent",
+    "dated_farmgate_prices": "blocked_retail_only",
+    "seed_costs": "blocked",
+    "fertilizer_costs": "blocked",
+    "crop_protection_costs": "blocked",
+    "irrigation_water_energy": "partial_context_only_no_unit_costs",
+    "labour": "blocked",
+    "machinery": "blocked",
+    "regional_enterprise_budgets": "blocked",
+    "currency_exchange": "partial_LYD_known_rate_basis_and_locale_tests_missing",
+    "provenance": "partial_sources_and_dates_recorded_primary_geographic_crosswalk_incomplete",
+    "calculator_mapping_tests": "blocked"
+  },
+  "next_steps": [
+    "Confirm current governorate or other first-level boundaries/codes; reconcile Ministry municipal directory with legal framework.",
+    "Obtain official GIS boundaries and municipality/locality code crosswalk if local selector detail is required.",
+    "Extract primary crop-by-crop area, production and yield by current geography; reconcile barley yield.",
+    "Obtain farmgate producer prices by crop, grade, date, unit and location.",
+    "Obtain farmer-paid input prices, labour and machinery rates, water/energy costs and regional enterprise budgets.",
+    "Document LYD exchange-rate convention, calculator mapping, localized labels and regional calculation tests."
+  ],
+  "safeguards": [
+    "No invented crop or price values.",
+    "National statistics were not assigned to municipalities.",
+    "Retail prices were not relabelled as farmgate.",
+    "The repealed 19-district decision was not used as current geography.",
+    "No active profile or calculator formula changed.",
+    "No merge, pull request or deployment."
+  ],
+  "sources": [
+    "https://www.lgm.gov.ly/municipalities",
+    "https://ssf.gov.ly/wp-content/uploads/2012/09/قانون-رقم-59-لسنة-2012-بشان-نظام-الادارة-المحلية.pdf",
+    "https://lawsociety.ly/legislation/قرار-184-تصويب-حكم-بقرار-رقم-182-إنشاء-وتنظيم-المقاطعات/",
+    "https://www.sesric.org/cif.php?c_code=26",
+    "https://cb.apps.fao.org/country/LBY/pdf_archive/LBY_Archive.pdf",
+    "https://lpi.ltnet.gov.ly/",
+    "https://microdata.worldbank.org/catalog/6168",
+    "https://www.ifad.org/documents/48415603/49455873/Libya%2BCSN%2B2023-2024%2B.pdf/cb0c2a95-72c0-92d0-0c65-853f9d3acf71?t=1728301616674"
+  ]
+}
