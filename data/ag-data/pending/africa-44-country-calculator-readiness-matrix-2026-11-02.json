@@ -1443,11 +1443,11 @@
       "code": "LY",
       "name": "Libya",
       "evidence_file": "data/ag-data/pending/libya-calculator-readiness-batch-57-2026-11-05.json",
-      "existing_research_note": "2026-11-05 follow-up: FAO GIEWS 16-Jul-2026 forecasts 150,000 t cereals (20% below 5-year average); Libya Trade Network Local Price Index bulletin 936 dated 2026-11-05 supplies cucumber LYD7/kg, tomato 11, potato 8, hot green pepper 7, sweet pepper 12, laying feed 310 LYD/quintal and dairy feed 350 LYD/quintal. All retail/local market observations, not farmgate. Official 2024-25 XLSX metadata confirmed (18.1 KB; updated 2026-09-29) but download failed; no workbook values extracted. World Bank RTFP 41 markets through 2026-10 remains modelled/market price context. No validated farmgate prices, full input costs or enterprise budgets.",
+      "existing_research_note": "2026-12-07 follow-up 63: Ministry of Local Government current municipalities directory lists municipal local-government units numbered through 143; Law 59/2012 defines governorates, municipalities and localities, but current governorate boundaries/codes not verified. Cabinet Decision 184/2022 listing 19 districts is marked repealed and is not used. SESRIC 2024 national cereals: 249,794 ha, 164,800.15 t, 659.7 hg/ha; barley 126,698 ha and 65,000 t but displayed yield 513 hg/ha remains inconsistent. Libya Trade Network LPI 2026-12-06 lists retail vegetables in LYD/kg; retail only, not farmgate. No first-level selector, regional crop tables, producer prices, farmer-paid costs, budgets or tests certified.",
       "calculator_status": "not_active",
       "criterion_status": {
-        "crop_area_production_yield_by_commodity_and_season": "partial_2024_national_cereal_series_and_2026_FAO_forecast_available; barley yield unit discrepancy and regional commodity yield tables unresolved",
-        "dated_local_farmgate_prices_and_units": "blocked_official_LTN_2026_11_05_bulletin_and_WB_41_market_RTFP_are_retail_or_market_estimates_not_farmgate",
+        "crop_area_production_yield_by_commodity_and_season": "partial_2024_national_cereal_area_production_yield_series_recorded_but_no_municipality_or_first_level_regional_crop_tables; barley_yield_513_hg_ha_conflicts_with_reported_area_and_production; 2026_FAO_forecast_remains_forecast_only",
+        "dated_local_farmgate_prices_and_units": "blocked_2026_12_06_LTN_LPI_retail_prices_recorded_in_LYD_per_kg_but_no_verified_farmgate_producer_price_series_or_market_to_municipality_crosswalk",
         "seed_and_planting_material_costs": "blocked_no_farmer_paid_unit_price_schedule",
         "fertilizer_and_soil_amendment_costs": "blocked_no_farmer_paid_prices_and_application_rates",
         "crop_protection_costs": "blocked_no_crop_specific_cost_schedule",
@@ -1455,18 +1455,20 @@
         "labour_rates_and_operations": "blocked_no_current_region_by_operation_wage_table",
         "machinery_and_land_preparation_costs": "blocked_no_current_hire_or_land_preparation_schedule",
         "regional_enterprise_budget_and_gross_margin": "blocked_no_costed_regional_enterprise_budgets",
-        "currency_and_exchange_rate_method": "partial_LYD_confirmed_exchange_rate_volatility_and_tests_pending",
-        "source_provenance_and_observation_date": "partial_FAO_GIEWS_2026_07_16_LTN_bulletin_2026_11_05_WB_RTFP_2026_10_catalogue_verified; official annual XLSX metadata verified but data extraction failed",
+        "currency_and_exchange_rate_method": "partial_LYD_currency_confirmed_but_official_vs_parallel_rate_basis_and_localized_rounding_conversion_tests_not_defined",
+        "source_provenance_and_observation_date": "partial_official_ministry_geography_law_archive_SESRIC_FAO_and_LTN_sources_with_dates_and_units_recorded_but_primary_crop_series_and_geographic_crosswalk_incomplete",
         "calculator_mapping_and_test_cases": "blocked"
       },
       "blockers": [
-        "Reconcile barley yield against primary FAOSTAT item/element/year; retain original source units and do not silently overwrite.",
-        "Retrieve and extract the official Libya Trade Network 2024-2025 XLSX; metadata is verified but the file download endpoint failed.",
-        "Extract dated market series and preserve retail/wholesale/farmgate distinctions; obtain producer prices by crop, grade and region.",
-        "Obtain farmer-paid seed, fertilizer, crop-protection, labour, machinery, fuel, water, energy and transport costs.",
-        "Build crop-specific regional enterprise budgets and LYD calculator test cases."
+        "Verify current legal first-level administrative geography. Ministry publishes municipal local-government units; governorate boundaries/codes were not verified. Do not use the 19 districts in Cabinet Decision 184/2022 because the legal archive marks it repealed.",
+        "Obtain an official current municipality/locality code and GIS boundary crosswalk if municipal-level selector detail is used.",
+        "Extract primary crop-by-crop area, production and yield tables by current administrative geography; reconcile the 2024 barley yield inconsistency.",
+        "Obtain dated farmgate producer prices by commodity, grade, unit and location. LTN Local Price Index observations are retail only.",
+        "Extract official 2024-2025 market workbook values and determine price level, units, geography and observation dates; metadata alone is insufficient.",
+        "Obtain farmer-paid seed, fertilizer, crop-protection, irrigation, water, energy, labour, machinery, land-preparation and transport costs.",
+        "Build region-specific enterprise budgets, document LYD exchange-rate basis, map data to calculator schema and create country/region tests."
       ],
-      "next_step": "Retry official Trade Network XLSX retrieval and reconcile primary FAOSTAT crop series; then obtain farmgate producer prices and farmer-facing input quotations before enterprise-budget construction."
+      "next_step": "Resolve Libya's current first-level geography and municipality boundary/code crosswalk; retrieve primary FAOSTAT/Libyan crop tables and reconcile barley yield; obtain producer prices and farmer-paid input quotations before regional budgets or calculator mapping."
     },
     {
       "code": "MG",
