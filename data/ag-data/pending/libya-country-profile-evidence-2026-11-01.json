@@ -6,7 +6,7 @@
     "currency": "LYD",
     "currency_name": "Libyan dinar"
   },
-  "record_date": "2026-11-04",
+  "record_date": "2026-12-07",
   "status": "research_only_not_published_to_calculator",
   "purpose": "Country evidence register entry. This record documents sourced agricultural context and identifies data suitable for later validation; it is not an enterprise budget, price feed, or calculator profile.",
   "calculator_readiness": "not_ready_research_only",
@@ -527,6 +527,152 @@
         "The platform describes local-market prices; wholesale/retail status, market geography, commodity grades and transport/tax treatment must be checked in the workbook.",
         "Do not classify the workbook as farmgate evidence without explicit producer-market metadata."
       ]
+    },
+    {
+      "id": "LY-12",
+      "topic": "Current legal and operational local-government geography",
+      "source": "Libya Ministry of Local Government, Municipalities directory; Law No. 59 of 2012; Legal Society Libya archive for Cabinet Decision No. 184/2022",
+      "source_url": "https://www.lgm.gov.ly/municipalities",
+      "supporting_sources": [
+        "https://ssf.gov.ly/wp-content/uploads/2012/09/قانون-رقم-59-لسنة-2012-بشان-نظام-الادارة-المحلية.pdf",
+        "https://lawsociety.ly/legislation/قرار-184-تصويب-حكم-بقرار-رقم-182-إنشاء-وتنظيم-المقاطعات/"
+      ],
+      "reference_date": "accessed 2026-12-07",
+      "values": [
+        {
+          "indicator": "municipal_directory",
+          "value": "Ministry directory lists municipal local-government units, numbered up to 143",
+          "unit": "municipalities/list entries",
+          "period": "current directory as crawled 2026-12-07",
+          "status": "official_directory",
+          "note": "Municipalities are local-government units, not a verified governorate/first-level regional boundary dataset."
+        },
+        {
+          "indicator": "local_government_levels",
+          "value": "governorates, municipalities, localities",
+          "unit": "legal structure",
+          "period": "Law No. 59 of 2012",
+          "status": "legal_framework",
+          "note": "A 2020 national cancer-registry report says governorates had yet to be formally delineated; current governorate boundaries and codes were not found in this pass."
+        },
+        {
+          "indicator": "district_decision_184_2022",
+          "value": 19,
+          "unit": "districts/muqataat",
+          "period": "Cabinet Decision No. 184 of 2022, issued 2022-02-28",
+          "status": "repealed",
+          "note": "The legal archive marks Decision 184/2022 fully repealed. Its 19 proposed districts must not be used as current administrative regions."
+        }
+      ],
+      "caveats": [
+        "The official Ministry municipal directory is useful for operational municipal-level geography but is not proof of a current first-level governorate layer.",
+        "Do not use the 19-district list from Decision 184/2022: the legal archive explicitly records the decision as fully repealed.",
+        "The Ministry directory does not provide a stable official GIS boundary/code crosswalk in the retrieved page.",
+        "Libya therefore remains without a verified first-level region selector for this readiness criterion."
+      ]
+    },
+    {
+      "id": "LY-13",
+      "topic": "2024 national crop statistics and current local consumer-price observations",
+      "source": "SESRIC Libya in Figures; FAO GIEWS; Libya Trade Network Local Price Index",
+      "source_url": "https://www.sesric.org/cif.php?c_code=26",
+      "supporting_sources": [
+        "https://cb.apps.fao.org/country/LBY/pdf_archive/LBY_Archive.pdf",
+        "https://lpi.ltnet.gov.ly/"
+      ],
+      "reference_date": "2024 production observations; retail bulletin dated 2026-12-06",
+      "values": [
+        {
+          "indicator": "cereals_harvested_area",
+          "value": 249794,
+          "unit": "ha",
+          "period": "2024",
+          "status": "reported_national_statistic"
+        },
+        {
+          "indicator": "cereals_production",
+          "value": 164800.15,
+          "unit": "tonnes",
+          "period": "2024",
+          "status": "reported_national_statistic"
+        },
+        {
+          "indicator": "cereals_yield",
+          "value": 659.7,
+          "unit": "hg/ha",
+          "period": "2024",
+          "status": "reported_national_statistic",
+          "note": "National cereal aggregate only; not a regional crop yield."
+        },
+        {
+          "indicator": "barley_harvested_area",
+          "value": 126698,
+          "unit": "ha",
+          "period": "2024",
+          "status": "reported_national_statistic"
+        },
+        {
+          "indicator": "barley_production",
+          "value": 65000,
+          "unit": "tonnes",
+          "period": "2024",
+          "status": "reported_national_statistic"
+        },
+        {
+          "indicator": "barley_yield",
+          "value": 513,
+          "unit": "hg/ha",
+          "period": "2024",
+          "status": "reported_national_statistic_flagged",
+          "note": "Conflicts with 65,000 t divided by 126,698 ha. Retain original source value and block use pending primary-source reconciliation."
+        },
+        {
+          "indicator": "retail_tomato_price",
+          "value": 10,
+          "unit": "LYD/kg",
+          "period": "2026-12-06",
+          "status": "reported_retail_price",
+          "market_level": "retail"
+        },
+        {
+          "indicator": "retail_onion_price",
+          "value": 7,
+          "unit": "LYD/kg",
+          "period": "2026-12-06",
+          "status": "reported_retail_price",
+          "market_level": "retail"
+        },
+        {
+          "indicator": "retail_potato_price",
+          "value": 8,
+          "unit": "LYD/kg",
+          "period": "2026-12-06",
+          "status": "reported_retail_price",
+          "market_level": "retail"
+        },
+        {
+          "indicator": "retail_hot_green_pepper_price",
+          "value": 8,
+          "unit": "LYD/kg",
+          "period": "2026-12-06",
+          "status": "reported_retail_price",
+          "market_level": "retail"
+        },
+        {
+          "indicator": "retail_cucumber_price",
+          "value": 8,
+          "unit": "LYD/kg",
+          "period": "2026-12-06",
+          "status": "reported_retail_price",
+          "market_level": "retail"
+        }
+      ],
+      "caveats": [
+        "Crop figures are national aggregates and cannot be assigned to municipalities or proposed districts.",
+        "SESRIC barley yield is internally inconsistent with reported area and production; no correction is inferred.",
+        "The 2026-12-06 Local Price Index values are retail, not farmgate. The displayed page does not provide a complete market-by-market geographic crosswalk.",
+        "No current farmgate series, supplier price list or region-specific cost schedule was extracted."
+      ]
     }
   ],
   "data_quality_assessment": {
@@ -536,7 +682,9 @@
       "An official Libya Trade Network local market price dataset for 2024-2025.",
       "FAOSTAT-sourced national crop and livestock leads for 2024.",
       "IFAD regional farm-structure context, WFP/Ministry smallholder assessment, and FAO irrigation-infrastructure research.",
-      "Official Local Price Index bulletin dated 2026-11-03 provides item-level retail observations for vegetables, poultry and eggs with units; these are explicitly excluded from farmgate revenue inputs."
+      "Official Local Price Index bulletin dated 2026-11-03 provides item-level retail observations for vegetables, poultry and eggs with units; these are explicitly excluded from farmgate revenue inputs.",
+      "The Ministry of Local Government's current municipal directory and the 2012 local-government law clarify the distinction between governorates, municipalities and localities. The 2022 decision purporting to establish 19 districts is marked repealed in the legal archive.",
+      "A 2026-12-06 official Libya Trade Network Local Price Index snapshot provides dated retail observations with explicit units; these are retained as retail context only."
     ],
     "material_gaps": [
       "No verified current farm-gate producer price series extracted.",
@@ -547,7 +695,11 @@
       "No completed current agricultural census tables were located; the Ministry reported census preparation in January 2026.",
       "Irrigation-water costs and groundwater sustainability vary by region and are not represented by a single national cost.",
       "A current official daily retail bulletin is now documented, but it does not close the farmgate-price gap; producer prices by commodity, market, grade and date are still missing.",
-      "The official 2024-2025 local market-price XLSX is identified at its corrected dataset URL, but its rows and market-level classifications still need extraction."
+      "The official 2024-2025 local market-price XLSX is identified at its corrected dataset URL, but its rows and market-level classifications still need extraction.",
+      "Current governorate/first-level boundaries and official codes remain unverified. The Ministry directory is municipal-level; the 2022 19-district decision is marked repealed.",
+      "The 2024 national crop statistics do not supply municipality-level area/production/yield in the sources extracted. Barley yield metadata remains inconsistent.",
+      "The 2026-12-06 LPI observations are retail, not farmgate, and no market-to-municipality crosswalk was established.",
+      "No current farmer-paid seed, fertilizer, crop-protection, irrigation-energy, labour or machinery costs, or regional enterprise budgets."
     ],
     "readiness_decision": "not_ready_research_only",
     "conditions_before_calculator_activation": [
@@ -556,7 +708,10 @@
       "Extract the World Bank monthly price microdata only for market context, retaining observed/imputed flags and market coverage.",
       "Obtain current region-specific farm-gate prices and supplier quotations for inputs.",
       "Build crop-specific enterprise budgets with explicit irrigation, fuel/electricity, labour and logistics assumptions.",
-      "Validate all units, currency, exchange-rate basis and reference dates with local agricultural institutions or extension partners."
+      "Validate all units, currency, exchange-rate basis and reference dates with local agricultural institutions or extension partners.",
+      "Confirm the current legal first-level geography and acquire official municipal/locality codes and boundary crosswalks before building a selector.",
+      "Extract primary FAOSTAT/Libyan crop area, production and yield tables with geography and reference period; reconcile barley yield.",
+      "Obtain dated producer-gate prices and farmer-paid input quotations by crop and location; do not substitute LPI retail prices."
     ]
   },
   "sources": [
