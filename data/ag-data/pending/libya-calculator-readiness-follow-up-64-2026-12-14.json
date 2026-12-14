@@ -1,0 +1,45 @@
+{
+  "title": "Libya calculator readiness follow-up 64 — official currency and legal geography check",
+  "country": {
+    "name": "Libya",
+    "iso_alpha2": "LY"
+  },
+  "review_date": "2026-12-14",
+  "status": "research_only_not_calculator_ready",
+  "findings": [
+    "Central Bank of Libya official exchange-rate page displayed rates for 14 December 2026: USD average 6.5226 LYD (buy 6.5063, sell 6.5389) and EUR average 7.0307 LYD (buy 7.0131, sell 7.0483). These are reference rates, not a completed calculator FX policy.",
+    "Ministry of Local Government states Law No. 59/2012 establishes three local-government levels: governorates, municipalities and localities. The Ministry legal page also lists Law No. 9/2013 as an amendment.",
+    "A current, legally verified complete governorate list and geographic-code/boundary crosswalk were not established. The 19-district proposal previously identified is not used as current geography.",
+    "2024 cereal and barley statistics remain national aggregates. The reported barley yield of 513 hg/ha is inconsistent with 65,000 tonnes divided by 126,698 ha; discrepancy remains open.",
+    "No verified current farmgate price series or regional farmer-paid input-cost schedules were extracted."
+  ],
+  "currency_reference": {
+    "date": "2026-12-14",
+    "currency": "LYD",
+    "USD": {
+      "average": 6.5226,
+      "buy": 6.5063,
+      "sell": 6.5389
+    },
+    "EUR": {
+      "average": 7.0307,
+      "buy": 7.0131,
+      "sell": 7.0483
+    }
+  },
+  "sources": [
+    "https://cbl.gov.ly/en/currency-exchange-rates/",
+    "https://www.lgm.gov.ly/about-us/about-info",
+    "https://www.lgm.gov.ly/legal/laws/",
+    "https://mof.gov.ly/uploads/2022/09/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9-.pdf",
+    "https://www.sesric.org/cif.php?c_code=26"
+  ],
+  "safeguards": [
+    "Libya remains not_active.",
+    "No unverified governorate/district list was added to the region selector.",
+    "No national crop totals or retail prices were converted into regional farmgate assumptions.",
+    "No calculator formula or active profile was modified.",
+    "No merge, pull request or deployment was performed."
+  ],
+  "next_step": "Obtain an authoritative current governorate list and boundaries, regional crop/season tables, dated producer prices and itemized input costs; then implement and test the LYD/FX method."
+}
