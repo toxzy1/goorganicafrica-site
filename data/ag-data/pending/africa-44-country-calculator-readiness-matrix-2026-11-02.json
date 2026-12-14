@@ -1455,8 +1455,8 @@
         "labour_rates_and_operations": "blocked_no_current_region_by_operation_wage_table",
         "machinery_and_land_preparation_costs": "blocked_no_current_hire_or_land_preparation_schedule",
         "regional_enterprise_budget_and_gross_margin": "blocked_no_costed_regional_enterprise_budgets",
-        "currency_and_exchange_rate_method": "partial_LYD_currency_confirmed_but_official_vs_parallel_rate_basis_and_localized_rounding_conversion_tests_not_defined",
-        "source_provenance_and_observation_date": "partial_official_ministry_geography_law_archive_SESRIC_FAO_and_LTN_sources_with_dates_and_units_recorded_but_primary_crop_series_and_geographic_crosswalk_incomplete",
+        "currency_and_exchange_rate_method": "partial_LYD_domestic_currency_confirmed_and_Central_Bank_official_daily_USD_EUR_rates_extracted_for_2026_12_14; calculator_policy_for_imported_inputs_rate_side_fees_date_and_rounding_tests_not_defined",
+        "source_provenance_and_observation_date": "improved_2026_12_14_Central_Bank_official_daily_rates_and_Ministry_of_Local_Government_legal_structure_pages_recorded; primary_regional_crop_series_and_producer_cost_sources_still_missing",
         "calculator_mapping_and_test_cases": "blocked"
       },
       "blockers": [
@@ -1466,9 +1466,13 @@
         "Obtain dated farmgate producer prices by commodity, grade, unit and location. LTN Local Price Index observations are retail only.",
         "Extract official 2024-2025 market workbook values and determine price level, units, geography and observation dates; metadata alone is insufficient.",
         "Obtain farmer-paid seed, fertilizer, crop-protection, irrigation, water, energy, labour, machinery, land-preparation and transport costs.",
-        "Build region-specific enterprise budgets, document LYD exchange-rate basis, map data to calculator schema and create country/region tests."
+        "Build region-specific enterprise budgets, document LYD exchange-rate basis, map data to calculator schema and create country/region tests.",
+        "Current first-level governorate list and official geographic codes/boundaries are not verified; do not use repealed or proposed district structures.",
+        "Current dated farmgate prices by supported crop, grade, market and unit remain unavailable.",
+        "Current farmer-paid seed, fertilizer, crop-protection, irrigation, energy, labour and machinery costs by region remain unavailable.",
+        "Official exchange-rate reference exists, but imported-input conversion policy (buy/sell/average, date, fees and rounding) and calculator tests are not implemented."
       ],
-      "next_step": "Resolve Libya's current first-level geography and municipality boundary/code crosswalk; retrieve primary FAOSTAT/Libyan crop tables and reconcile barley yield; obtain producer prices and farmer-paid input quotations before regional budgets or calculator mapping."
+      "next_step": "Verify the currently enacted governorate list and boundaries with an official legal instrument; obtain region/season crop tables and producer-price/input-cost schedules; define dated LYD conversion rules and country regression tests."
     },
     {
       "code": "MG",
