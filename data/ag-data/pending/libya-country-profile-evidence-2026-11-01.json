@@ -755,5 +755,60 @@
       "name": "Natlas FAOSTAT-derived Libya crop and livestock compilation, 2024",
       "url": "https://natlas.org/country/libya/agriculture-and-food"
     }
-  ]
+  ],
+  "currency": {
+    "current_official_reference": {
+      "observation_date": "2026-12-14",
+      "source": "Central Bank of Libya official currency exchange rates",
+      "source_url": "https://cbl.gov.ly/en/currency-exchange-rates/",
+      "currency": "LYD",
+      "rates_per_unit": {
+        "USD": {
+          "average": 6.5226,
+          "buy": 6.5063,
+          "sell": 6.5389,
+          "unit": "1 USD"
+        },
+        "EUR": {
+          "average": 7.0307,
+          "buy": 7.0131,
+          "sell": 7.0483,
+          "unit": "1 EUR"
+        }
+      },
+      "usage_note": "Dated official exchange-rate reference only. Not a calculator conversion policy. Domestic farmgate revenue and local input costs should remain in LYD. Imported inputs require a declared official buy/sell/average basis, transaction date, fees and any applicable access restrictions before conversion.",
+      "access_note": "Public Central Bank rates page; rates are daily and must be re-fetched for the applicable transaction/reference date."
+    }
+  },
+  "administrative_geography": {
+    "legal_structure_review_2026_12_14": {
+      "source": "Libya Ministry of Local Government",
+      "source_url": "https://www.lgm.gov.ly/about-us/about-info",
+      "legal_source": "https://www.lgm.gov.ly/legal/laws/",
+      "legal_basis": "Local Administration Law No. 59 of 2012, as amended by Law No. 9 of 2013",
+      "levels": [
+        "governorates (muhafazat)",
+        "municipalities (baladiyat)",
+        "localities (mahallat)"
+      ],
+      "note": "The Ministry describes this three-level structure. Its current public pages do not establish a current complete governorate list with legal boundary/code crosswalk. Do not substitute an unverified 19-district proposal or the municipality directory for a verified governorate selector.",
+      "status": "first_level_region_lookup_not_verified"
+    }
+  },
+  "follow_up_2026_12_14": {
+    "date": "2026-12-14",
+    "findings": [
+      "Central Bank of Libya's official rates page displayed 14 December 2026: USD average 6.5226 LYD (buy 6.5063, sell 6.5389); EUR average 7.0307 LYD (buy 7.0131, sell 7.0483).",
+      "The Ministry of Local Government confirms Law 59/2012 defines three local-government levels: governorates, municipalities and localities; its legal page lists the 2013 amending law.",
+      "The 2024 cereal and barley national statistics remain national-only. Barley reported yield 513 hg/ha does not reconcile with 65,000 tonnes / 126,698 ha; preserve and flag.",
+      "No verified current farmgate producer-price observations or regional input-cost schedule were found in this follow-up."
+    ],
+    "sources": [
+      "https://cbl.gov.ly/en/currency-exchange-rates/",
+      "https://www.lgm.gov.ly/about-us/about-info",
+      "https://www.lgm.gov.ly/legal/laws/",
+      "https://mof.gov.ly/uploads/2022/09/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9-.pdf",
+      "https://www.sesric.org/cif.php?c_code=26"
+    ]
+  }
 }
