@@ -2055,7 +2055,7 @@
       "code": "CG",
       "name": "Republic of the Congo",
       "evidence_file": "data/ag-data/pending/republic-of-the-congo-calculator-readiness-batch-58-2026-11-05.json",
-      "existing_research_note": "2026-11-05 follow-up: FAO GIEWS June 2026 cassava/maize outlook and 410,000 t cereal-import forecast documented; INS price bulletin catalogue through Aug 2026 and Commerce dashboard (42 collection points/126 products) identified; Soko weekly-market platform and Apr 27 sample rechecked. Crop tables, producer prices, input costs and department budgets remain unvalidated.",
+      "existing_research_note": "2026-12-21 follow-up: primary legal and government sources now confirm the 2024 change from 12 to 15 departments, effective 08 Oct 2024; 15 departments were appointed prefects by decree 2025-87 on 31 Mar 2025; Official Journal 2026 and Finance Ministry T2-2026 administrative map corroborate 15. First-level selector added. Historical crop data still requires crosswalk to the new boundaries; INS crop tables, farmgate prices, farmer-paid inputs and enterprise budgets remain incomplete.",
       "calculator_status": "not_active",
       "criterion_status": {
         "crop_area_production_yield_by_commodity_and_season": "partial_FAO_2026_qualitative_outlook_and_secondary_national_series; INS_2024_plant_production_and_RGA_tables_not_extracted",
@@ -2073,13 +2073,12 @@
       },
       "blockers": [
         "Extract numerical crop/area/production tables from INS 2024 plant-production survey and preliminary agricultural census.",
-        "Validate primary FAOSTAT crop item/element/year observations against INS tables; preserve differences.",
+        "Crosswalk historical agricultural observations to the 15 departments created/reorganised on 08 October 2024; do not assume older 12-department series align.",
         "Obtain official item-level price exports and verify market, date, grade, unit and retail/wholesale/farmgate level.",
         "Collect current farmer-paid seed, fertilizer, crop-protection, labour, machinery, irrigation/energy, transport and post-harvest costs.",
-        "Resolve current department names and historical boundary crosswalk from primary legal sources.",
-        "Construct department-specific enterprise budgets and XAF regression tests for the target commodity profiles."
+        "Construct department-specific enterprise budgets and XAF regression tests for target commodity profiles."
       ],
-      "next_step": "Extract INS 2024 crop tables and official item-level price exports; verify producer price level and obtain farmer-paid input quotations before regional budget construction.",
+      "next_step": "Extract INS 2024 and 2023 crop tables; build a documented historical-to-current 15-department crosswalk; obtain current farmgate prices and input quotations before regional enterprise budgets and calculator tests.",
       "batch_14_review": {
         "review_date": "2026-11-02",
         "source_notes": "Reviewed the INS-Congo agricultural census catalogue. It lists the 2024 preliminary agricultural census results, 2023 cultivated-area and production report, 2022 agricultural holdings report, 2021 food-crop census and 2020 agricultural atlas. These are confirmed source leads, but numerical tables have not yet been extracted. Administrative geography remains unresolved: ASARECA describes 12 departments, while a newer secondary source reports 15 following an October 2024 reorganisation. No region selector was added because primary legal confirmation and a historical boundary crosswalk are still required.",
@@ -2122,6 +2121,43 @@
           "Administrative geography still requires primary legal confirmation and a boundary crosswalk."
         ],
         "regional_lookup": "Not added; current department list and historical crosswalk remain unverified from primary legal sources."
+      },
+      "batch_65_review": {
+        "review_date": "2026-12-21",
+        "administrative_geography": "Verified 15 first-level departments. The 2024 legal reorganisation is effective 08 October 2024; the three new departments are Djoué-Léfini, Nkéni-Alima and Congo-Oubangui. A 31 March 2025 government decree appointed prefects for all 15 departments. The first-level region lookup now uses the 15 names.",
+        "departments": [
+          "Kouilou",
+          "Niari",
+          "Bouenza",
+          "Lékoumou",
+          "Pool",
+          "Djoué-Léfini",
+          "Plateaux",
+          "Nkéni-Alima",
+          "Cuvette",
+          "Cuvette-Ouest",
+          "Sangha",
+          "Congo-Oubangui",
+          "Likouala",
+          "Brazzaville",
+          "Pointe-Noire"
+        ],
+        "sources": [
+          "https://www.sgg.cg/JO/2024/congo-jo-2024-42.pdf",
+          "https://www.gouvernement.cg/decentralisation-nomination-des-prefets-des-quinze-departements/",
+          "https://www.sgg.cg/JO/2026/congo-jo-2026-37.pdf",
+          "https://www.finances.gouv.cg/sites/default/files/documents/Note%20de%20conjoncture%2C%20T2-2026.pdf"
+        ],
+        "source_conflict_resolution": "Older INS/ministry pages and the 2024 diagnostic report still refer to 12 departments. Primary 2024 laws and 2025 prefect appointments establish the newer 15-department structure. The 12-department material is retained as historical context, not current geography.",
+        "lower_level_geography": "The 2026 Finance Ministry map labels district capitals/localities, but a complete current official district/sub-prefecture code list and geospatial crosswalk were not extracted. Lower-level selector not added.",
+        "agricultural_readiness": "No new crop, farmgate price, input-cost or enterprise-budget observations were promoted to calculator inputs in this geography-only follow-up. Existing evidence gaps remain.",
+        "safeguards": [
+          "CG remains not_active.",
+          "No historical crop observation has been reassigned to a new department without a documented boundary crosswalk.",
+          "No market-stall/consumer prices were relabelled as farmgate prices.",
+          "No active calculator profile or formula was changed.",
+          "No merge, pull request or deployment."
+        ]
       }
     },
     {
