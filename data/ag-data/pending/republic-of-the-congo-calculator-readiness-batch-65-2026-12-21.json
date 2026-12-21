@@ -1,0 +1,65 @@
+{
+  "title": "GoOrganicAfrica 44-country calculator readiness — Batch 65: Republic of the Congo",
+  "country": {
+    "name": "Republic of the Congo",
+    "iso_alpha2": "CG",
+    "iso_alpha3": "COG"
+  },
+  "review_date": "2026-12-21",
+  "status": "research_only_not_calculator_ready",
+  "administrative_geography": {
+    "first_level_unit": "Department",
+    "verified_count": 15,
+    "departments": [
+      "Kouilou",
+      "Niari",
+      "Bouenza",
+      "Lékoumou",
+      "Pool",
+      "Djoué-Léfini",
+      "Plateaux",
+      "Nkéni-Alima",
+      "Cuvette",
+      "Cuvette-Ouest",
+      "Sangha",
+      "Congo-Oubangui",
+      "Likouala",
+      "Brazzaville",
+      "Pointe-Noire"
+    ],
+    "effective_date": "2024-10-08",
+    "selector_added": true,
+    "lower_level_status": "district/sub-prefecture codes and current boundary crosswalk not fully verified"
+  },
+  "legal_basis": [
+    {
+      "source": "Official Journal, Law creating Congo-Oubangui, promulgated 08 October 2024",
+      "url": "https://www.sgg.cg/JO/2024/congo-jo-2024-42.pdf"
+    },
+    {
+      "source": "Government decree 2025-87 appointing prefects for fifteen departments, 31 March 2025",
+      "url": "https://www.gouvernement.cg/decentralisation-nomination-des-prefets-des-quinze-departements/"
+    },
+    {
+      "source": "Official Journal 2026, confirms fifteen departments after laws 25-2024, 26-2024 and 27-2024",
+      "url": "https://www.sgg.cg/JO/2026/congo-jo-2026-37.pdf"
+    },
+    {
+      "source": "Ministry of Finance T2-2026 administrative map",
+      "url": "https://www.finances.gouv.cg/sites/default/files/documents/Note%20de%20conjoncture%2C%20T2-2026.pdf"
+    }
+  ],
+  "conflict": "Older sources continue to describe twelve departments. The 2024 legal texts and 2025 prefect appointments establish fifteen current departments. Historical agricultural data must be crosswalked before department-level use.",
+  "remaining_gaps": [
+    "INS 2024 preliminary plant-production and agricultural census numeric tables not extracted/reconciled.",
+    "Historical-to-current department boundary crosswalk is missing.",
+    "Current dated crop farmgate prices not verified; Soko observations and World Bank/WFP market estimates remain market-side context.",
+    "Current farmer-paid seed, fertilizer, crop protection, irrigation, energy, labour and machinery costs unavailable.",
+    "No complete department-level enterprise budgets or calculator schema/test cases."
+  ],
+  "safeguards": [
+    "Country remains not_active.",
+    "No active calculator formula/profile changed.",
+    "No merge, pull request or deployment."
+  ]
+}
