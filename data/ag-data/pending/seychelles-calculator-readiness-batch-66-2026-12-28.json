@@ -13,14 +13,17 @@
     "The Ministry's official District Profiles directory, across three pages, contains 27 named profile entries: Anse Aux Pins, Anse Boileau, Anse Etoile, Anse Royale, Au Cap, Baie Lazare, Baie Ste Anne Praslin, Beau Vallon, Bel Air, Bel Ombre, Cascade, English River, Glacis, Grand Anse Mahe, Grand Anse Praslin, Ile Perseverance One, Ile Perseverance Two, La Digue, Les Mamelles, Mont Buxton, Mont Fleuri, Plaisance, Pointe Larue, Port Glaud, Roche Caiman, St Louis and Takamaka.",
     "The official summary and named profile count conflict. No selector was added because excluding or combining one named profile without Ministry confirmation would be an unsupported assumption.",
     "The official district pages list sub-district names, but the reviewed material does not establish a complete uniform legal hierarchy with stable codes and boundaries suitable for calculator geography.",
-    "No new crop-by-district production tables, current island-level farmgate price series or itemized farmer-paid input quotations were extracted during this run. Previously recorded access limitations for NBS data workbooks and incomplete 2024 census tables remain."
+    "No new crop-by-district production tables, current island-level farmgate price series or itemized farmer-paid input quotations were extracted during this run. Previously recorded access limitations for NBS data workbooks and incomplete 2024 census tables remain.",
+    "Fresh NBS access check on 28 December 2026: the Production Statistics - Time Series workbook (created 30 November 2026, 560.56 KB) and TimeSeries_PPI_IPI workbook (created 30 November 2026, 80.34 KB) are listed on the public data-series page, but clicking the production workbook download redirects to a username/password login page. No workbook data was extracted; do not bypass authentication. NBS also lists a Production 2026 Q3 PDF dated 30 November 2026 (7.11 MB), but its agriculture-specific contents have not been established."
   ],
   "selector_decision": "unchanged_no_SC_region_lookup_entry_added_pending_official_reconciliation",
   "source_urls": [
     "https://www.localgovernment.gov.sc/",
     "https://www.localgovernment.gov.sc/district-profiles",
     "https://www.localgovernment.gov.sc/district-profiles?start=12",
-    "https://www.localgovernment.gov.sc/district-profiles?start=24"
+    "https://www.localgovernment.gov.sc/district-profiles?start=24",
+    "https://www.nbs.gov.sc/downloads/51-data-series",
+    "https://www.nbs.gov.sc/statistics/production"
   ],
   "safeguards": [
     "SC remains not_active.",
