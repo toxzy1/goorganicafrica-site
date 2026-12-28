@@ -1,0 +1,31 @@
+{
+  "title": "GoOrganicAfrica 44-country calculator readiness — Batch 66: Seychelles geography reconciliation",
+  "country": {
+    "name": "Seychelles",
+    "iso_alpha2": "SC",
+    "iso_alpha3": "SYC"
+  },
+  "review_date": "2026-12-28",
+  "branch": "data/44-country-calculator-readiness",
+  "status": "research_only_not_calculator_ready",
+  "findings": [
+    "The current Seychelles Ministry of Local Government homepage states 26 administrative districts and 27 District Administration Offices.",
+    "The Ministry's official District Profiles directory, across three pages, contains 27 named profile entries: Anse Aux Pins, Anse Boileau, Anse Etoile, Anse Royale, Au Cap, Baie Lazare, Baie Ste Anne Praslin, Beau Vallon, Bel Air, Bel Ombre, Cascade, English River, Glacis, Grand Anse Mahe, Grand Anse Praslin, Ile Perseverance One, Ile Perseverance Two, La Digue, Les Mamelles, Mont Buxton, Mont Fleuri, Plaisance, Pointe Larue, Port Glaud, Roche Caiman, St Louis and Takamaka.",
+    "The official summary and named profile count conflict. No selector was added because excluding or combining one named profile without Ministry confirmation would be an unsupported assumption.",
+    "The official district pages list sub-district names, but the reviewed material does not establish a complete uniform legal hierarchy with stable codes and boundaries suitable for calculator geography.",
+    "No new crop-by-district production tables, current island-level farmgate price series or itemized farmer-paid input quotations were extracted during this run. Previously recorded access limitations for NBS data workbooks and incomplete 2024 census tables remain."
+  ],
+  "selector_decision": "unchanged_no_SC_region_lookup_entry_added_pending_official_reconciliation",
+  "source_urls": [
+    "https://www.localgovernment.gov.sc/",
+    "https://www.localgovernment.gov.sc/district-profiles",
+    "https://www.localgovernment.gov.sc/district-profiles?start=12",
+    "https://www.localgovernment.gov.sc/district-profiles?start=24"
+  ],
+  "safeguards": [
+    "SC remains not_active.",
+    "No unsupported 27-entry selector added.",
+    "No active calculator profile or formula changed.",
+    "No farmgate/retail or national/regional data conflation."
+  ]
+}
