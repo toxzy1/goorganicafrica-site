@@ -2359,7 +2359,7 @@
       "code": "SC",
       "name": "Seychelles",
       "evidence_file": "data/ag-data/pending/seychelles-calculator-readiness-batch-60-2026-11-05.json",
-      "existing_research_note": "Batch 60: 2024 Agriculture Census covered 725 registered farmers on Mahé, Praslin, La Digue and Inner Islands; full crop tables not exposed in NBS public download view. CBS 2024 reports agriculture output +10%, eggs +11%, broiler slaughter -40%, culled pigs -12%, cattle slaughter +19%; CBS 2025 estimates primary sector -4.4%. 2024 pig output 676t, pork imports 908t. NBS 2026 Q2 report/time-series and Oct-2026 PPI listed but download links login-gated. August 2026 feed subsidy up to 30% for eligible livestock farmers; 2025 egg first-sale SCR3.50-4.50 each is dated lead only. Crop-by-island yields, current farmgate prices, inputs and budgets missing.",
+      "existing_research_note": "Batch 60: 2024 Agriculture Census covered 725 registered farmers on Mahé, Praslin, La Digue and Inner Islands; full crop tables not exposed in NBS public download view. CBS 2024 reports agriculture output +10%, eggs +11%, broiler slaughter -40%, culled pigs -12%, cattle slaughter +19%; CBS 2025 estimates primary sector -4.4%. 2024 pig output 676t, pork imports 908t. NBS 2026 Q2 report/time-series and Oct-2026 PPI listed but download links login-gated. August 2026 feed subsidy up to 30% for eligible livestock farmers; 2025 egg first-sale SCR3.50-4.50 each is dated lead only. Crop-by-island yields, current farmgate prices, inputs and budgets missing. 2026-12-28 follow-up: Current Ministry of Local Government website states Seychelles has 26 districts and 27 District Administration Offices (https://www.localgovernment.gov.sc/, accessed 2026-12-28). Its official District Profiles pages expose 27 named profile entries across three pages: Anse Aux Pins, Anse Boileau, Anse Etoile, Anse Royale, Au Cap, Baie Lazare, Baie Ste Anne Praslin, Beau Vallon, Bel Air, Bel Ombre, Cascade, English River, Glacis, Grand Anse Mahe, Grand Anse Praslin, Ile Perseverance One, Ile Perseverance Two, La Digue, Les Mamelles, Mont Buxton, Mont Fleuri, Plaisance, Pointe Larue, Port Glaud, Roche Caiman, St Louis and Takamaka (https://www.localgovernment.gov.sc/district-profiles; pages start=12 and start=24). This creates an unresolved official count/list discrepancy: 26 districts versus 27 named profiles/offices. The official profiles also list numerous sub-districts, but these are not yet verified as a uniform, legally coded lower-level geography. Do not add a 27-item selector or infer which profile should be excluded until the Ministry confirms the authoritative current district register and codes.",
       "calculator_status": "not_active",
       "criterion_status": {
         "crop_area_production_yield_by_commodity_and_season": "partial_2024_census_coverage_and_national_aggregate_indicators_verified_but_crop_by_island_area_output_yield_tables_not_extracted",
@@ -2383,7 +2383,8 @@
         "Obtain farmer invoices/quotations for seed, fertilizer, crop protection, feed, veterinary inputs, labour, machinery, land preparation, irrigation, water, electricity/fuel, transport and post-harvest handling.",
         "For livestock budgets, model the August 2026 feed subsidy only for eligible registered farmers and apply it to documented eligible purchases; include slaughter/carcass support only where the farmer qualifies and the programme rules are verified.",
         "Build separate Mahé, Praslin, La Digue and Inner Islands budgets only where data support the distinction; do not infer island yields from national totals.",
-        "Validate all enabled commodity mappings, SCR currency formatting and test cases before any calculator activation."
+        "Validate all enabled commodity mappings, SCR currency formatting and test cases before any calculator activation.",
+        "Resolve Ministry's current 26-district versus 27 named district-profile/office discrepancy and obtain authoritative current district codes/boundaries before creating the selector; verify whether listed sub-districts are formal consistent administrative units."
       ],
       "next_step": "Obtain the complete 2024 Agriculture Census and NBS 2026 production/PPI datasets, then validate 2026 island-level first-sale prices and farmer net input costs before constructing budgets.",
       "batch_60_review": {
@@ -2406,6 +2407,59 @@
         ],
         "key_findings": "2024 Agriculture Census covered 725 registered farmers across Mahé, Praslin, La Digue and Inner Islands. NBS lists 2026 Q2 production report and Aug 2026 production workbook, but downloads redirect to login. CBS 2024 livestock/egg indicators, CBS 2025 primary-sector contraction, 2024 pig production/imports, 2026 feed subsidy rules and 2025 egg first-sale price lead recorded. No complete crop-by-island tables or current cost schedules.",
         "activation_decision": "not_active_blocked_pending_census_tables_current_producer_prices_net_input_costs_island_budgets_and_tests"
+      },
+      "batch_66_review": {
+        "review_date": "2026-12-28",
+        "review_status": "official_geography_source_conflict_recorded_selector_not_changed",
+        "geography_findings": {
+          "ministry_current_summary": "26 administrative districts and 27 District Administration Offices",
+          "source": "https://www.localgovernment.gov.sc/",
+          "profile_pages": [
+            "https://www.localgovernment.gov.sc/district-profiles",
+            "https://www.localgovernment.gov.sc/district-profiles?start=12",
+            "https://www.localgovernment.gov.sc/district-profiles?start=24"
+          ],
+          "named_profile_count": 27,
+          "named_profiles": [
+            "Anse Aux Pins",
+            "Anse Boileau",
+            "Anse Etoile",
+            "Anse Royale",
+            "Au Cap",
+            "Baie Lazare",
+            "Baie Ste Anne Praslin",
+            "Beau Vallon",
+            "Bel Air",
+            "Bel Ombre",
+            "Cascade",
+            "English River",
+            "Glacis",
+            "Grand Anse Mahe",
+            "Grand Anse Praslin",
+            "Ile Perseverance One",
+            "Ile Perseverance Two",
+            "La Digue",
+            "Les Mamelles",
+            "Mont Buxton",
+            "Mont Fleuri",
+            "Plaisance",
+            "Pointe Larue",
+            "Port Glaud",
+            "Roche Caiman",
+            "St Louis",
+            "Takamaka"
+          ],
+          "decision": "Do not add selector entry while official count and profile list disagree. Ministry must clarify the canonical current 26-district register and explain the 27th profile/office.",
+          "lower_level_note": "Sub-district lists are published under profiles, but uniform legal status, codes and complete island coverage have not been established; do not import as calculator regions."
+        },
+        "agricultural_readiness": "No new crop-by-island, farmgate-price or current input-cost tables extracted in this run. Previously recorded census, price and NBS workbook access limitations remain. No new evidence justifies changing any non-geography criterion status.",
+        "safeguards": [
+          "Seychelles remains not_active.",
+          "No regional selector change made because of unresolved official 26-versus-27 count.",
+          "No national totals, CPI, retail prices or incomplete price leads converted into regional calculator inputs.",
+          "No active calculator data or formulas changed."
+        ],
+        "next_step": "Request or locate the Ministry's authoritative 26-district register, district codes and boundary layer; then extract the 2024 Agriculture Census and NBS production workbooks with island/district detail."
       }
     },
     {
