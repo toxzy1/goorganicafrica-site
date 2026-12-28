@@ -416,6 +416,41 @@
         "The 27 named profile cards may include a separate administrative office or profile arrangement; Ministry confirmation is required.",
         "Do not infer crop geography or import these sub-district names as uniformly defined calculator divisions."
       ]
+    },
+    {
+      "id": "nbs_december_2026_data_series_access_check",
+      "topic": "latest NBS production and price-index workbook access",
+      "source_name": "National Bureau of Statistics Seychelles — Data Series",
+      "source_url": "https://www.nbs.gov.sc/downloads/51-data-series",
+      "reference_date": "accessed 2026-12-28",
+      "observations": [
+        {
+          "item": "Production Statistics - Time Series",
+          "period": "latest listing created 2026-11-30",
+          "unit": "Excel workbook, 560.56 KB",
+          "status": "listed_but_download_login_gated",
+          "finding": "The NBS data-series page lists the workbook created 30 November 2026. Clicking its download link redirects to the NBS username/password login page; workbook contents could not be accessed or extracted in this run."
+        },
+        {
+          "item": "TimeSeries_PPI_IPI",
+          "period": "latest listing created 2026-11-30",
+          "unit": "Excel workbook, 80.34 KB",
+          "status": "listed_but_download_login_gated",
+          "finding": "The same data-series page lists this workbook; the public download link is routed through the NBS login endpoint. No agricultural producer-price values were extracted."
+        },
+        {
+          "item": "Production Statistics Q3 2026",
+          "period": "2026 Q3",
+          "unit": "PDF, 7.11 MB",
+          "status": "publicly_listed_but_not_extracted",
+          "finding": "The NBS homepage lists a Production 2026 Q3 PDF dated 30 November 2026. It is a selected-goods/services production publication; no farm-level or crop-by-district data were established from its listing."
+        }
+      ],
+      "caveats": [
+        "Do not bypass NBS authentication or use credentials not supplied by the user with authorization.",
+        "A workbook listing is not extracted data and does not establish agricultural variable coverage.",
+        "PPI/industrial production indices must not be relabelled as crop farmgate prices."
+      ]
     }
   ],
   "calculator_data_gaps": [
@@ -431,7 +466,8 @@
     "Confirm egg tray pack size, sales channel and current 2026 producer versus retail prices before converting any press-reported values to calculator inputs.",
     "Develop island-specific budgets reflecting land scarcity, imported input exposure, freight and water/irrigation costs.",
     "For aquaculture/fisheries, gather separate species-specific production, licensing, feed, equipment, harvest and first-sale price evidence.",
-    "Resolve the Ministry's current statement of 26 districts and 27 District Administration Offices against the 27 named entries in its official district-profile directory; obtain canonical 26-district register, codes and boundary GIS before adding Seychelles selector."
+    "Resolve the Ministry's current statement of 26 districts and 27 District Administration Offices against the 27 named entries in its official district-profile directory; obtain canonical 26-district register, codes and boundary GIS before adding Seychelles selector.",
+    "NBS Production Statistics - Time Series and TimeSeries_PPI_IPI workbooks dated 30 November 2026 are listed but their download links redirect to a username/password login page; request an authorized public release or access permission before extracting. NBS also lists Production 2026 Q3 PDF dated 30 November 2026; it has not been extracted and should not be assumed to contain crop-by-district data."
   ],
   "readiness_decision": {
     "classification": "research_evidence_record_present",
@@ -446,7 +482,8 @@
       "Livestock feed and slaughter subsidies announced in August 2026, but actual supplier prices and farmer net costs remain unverified",
       "No complete crop or livestock enterprise budgets and current input quotations",
       "Conflicting official/portal agriculture GDP-share estimates need reconciliation",
-      "Official administrative geography discrepancy: Ministry summary says 26 districts/27 offices while official profile directory contains 27 named entries; canonical district list and codes require clarification."
+      "Official administrative geography discrepancy: Ministry summary says 26 districts/27 offices while official profile directory contains 27 named entries; canonical district list and codes require clarification.",
+      "NBS 30-Nov-2026 production and PPI/IPI workbooks are authentication-gated at download; no authorized access or extractable workbook data was available."
     ],
     "next_step": "Resolve current district register/count with the Ministry; then extract the NBS production workbook and 2024 Agriculture Census island/district tables."
   },
