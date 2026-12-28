@@ -378,6 +378,44 @@
         "Feed subsidy eligibility and slaughter-fee support reduce eligible farmer expenses but do not establish the unsubsidised feed price, farmer's actual net cost, or complete cost per bird/pig.",
         "Current farmgate prices, crop input quotations, labour rates and island-level enterprise budgets remain unavailable in the reviewed sources."
       ]
+    },
+    {
+      "id": "december_2026_official_administrative_geography_reconciliation",
+      "topic": "current district count and named profile discrepancy",
+      "source_name": "Seychelles Ministry of Local Government and Inner Islands",
+      "source_url": "https://www.localgovernment.gov.sc/",
+      "companion_source_urls": [
+        "https://www.localgovernment.gov.sc/district-profiles",
+        "https://www.localgovernment.gov.sc/district-profiles?start=12",
+        "https://www.localgovernment.gov.sc/district-profiles?start=24"
+      ],
+      "reference_date": "accessed 2026-12-28",
+      "observations": [
+        {
+          "item": "Ministry district count",
+          "value": 26,
+          "unit": "administrative districts",
+          "status": "current_official_summary",
+          "finding": "The Ministry homepage states Seychelles has 26 districts and 27 District Administration Offices."
+        },
+        {
+          "item": "Named district profile entries",
+          "value": 27,
+          "unit": "profile entries",
+          "status": "official_profile_directory_count",
+          "finding": "Counting the three official profile pages yields 27 named entries, including Ile Perseverance One and Ile Perseverance Two as separate profiles."
+        },
+        {
+          "item": "Sub-district names",
+          "status": "official_profile_detail_but_legal_level_unverified",
+          "finding": "Individual district profiles list sub-districts, but a complete uniform coded lower-level register was not established."
+        }
+      ],
+      "caveats": [
+        "The official summary and profile directory do not reconcile; no district should be silently omitted or merged.",
+        "The 27 named profile cards may include a separate administrative office or profile arrangement; Ministry confirmation is required.",
+        "Do not infer crop geography or import these sub-district names as uniformly defined calculator divisions."
+      ]
     }
   ],
   "calculator_data_gaps": [
@@ -392,7 +430,8 @@
     "Obtain seed/planting material, fertiliser, crop-protection, irrigation, labour, transport and packaging quotations for sweet potato, cassava, banana, breadfruit, cinnamon, tea and vegetables.",
     "Confirm egg tray pack size, sales channel and current 2026 producer versus retail prices before converting any press-reported values to calculator inputs.",
     "Develop island-specific budgets reflecting land scarcity, imported input exposure, freight and water/irrigation costs.",
-    "For aquaculture/fisheries, gather separate species-specific production, licensing, feed, equipment, harvest and first-sale price evidence."
+    "For aquaculture/fisheries, gather separate species-specific production, licensing, feed, equipment, harvest and first-sale price evidence.",
+    "Resolve the Ministry's current statement of 26 districts and 27 District Administration Offices against the 27 named entries in its official district-profile directory; obtain canonical 26-district register, codes and boundary GIS before adding Seychelles selector."
   ],
   "readiness_decision": {
     "classification": "research_evidence_record_present",
@@ -406,8 +445,10 @@
       "Only limited dated producer-price leads for eggs; current price and transaction details require confirmation",
       "Livestock feed and slaughter subsidies announced in August 2026, but actual supplier prices and farmer net costs remain unverified",
       "No complete crop or livestock enterprise budgets and current input quotations",
-      "Conflicting official/portal agriculture GDP-share estimates need reconciliation"
-    ]
+      "Conflicting official/portal agriculture GDP-share estimates need reconciliation",
+      "Official administrative geography discrepancy: Ministry summary says 26 districts/27 offices while official profile directory contains 27 named entries; canonical district list and codes require clarification."
+    ],
+    "next_step": "Resolve current district register/count with the Ministry; then extract the NBS production workbook and 2024 Agriculture Census island/district tables."
   },
   "safeguards": [
     "Research-only evidence; not a live calculator dataset.",
